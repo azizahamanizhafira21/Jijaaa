@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ulang Tahun Spesial 🎉</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: linear-gradient(135deg, #a855f7, #d8b4fe);
+        color: white;
+        overflow: hidden;
+    }
+
+    .container {
+        margin-top: 50px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    img {
+        width: 200px;
+        margin: 20px;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s;
+    }
+
+    #yesBtn {
+        background-color: #22c55e;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: #ef4444;
+        color: white;
+        position: absolute;
+    }
+
+    .love {
+        font-size: 30px;
+        animation: float 3s infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+
+    #result {
+        font-size: 22px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎂 Selamat Ulang Tahun 🎂</h1>
+    <h2>Untuk Siswa SMA Negeri 1 Bantaeng 💜</h2>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Boneka Lucu">
+
+    <p>Apakah kamu senang di hari ulang tahunmu? 🥳❤️</p>
+
+    <button id="yesBtn" class="btn">Yes 💖</button>
+    <button id="noBtn" class="btn">No 😢</button>
+
+    <div id="result"></div>
+
+    <div class="love">❤️ 💜 ❤️ 💜 ❤️</div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const result = document.getElementById("result");
+
+    // Tombol NO kabur
+    noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * (window.innerWidth - 100);
+        const y = Math.random() * (window.innerHeight - 50);
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    });
+
+    // Jika klik YES
+    yesBtn.addEventListener("click", () => {
+        result.innerHTML = "Yay! Semoga harimu penuh kebahagiaan 🥰🎉❤️";
+    });
+</script>
+
+</body>
+</html>
